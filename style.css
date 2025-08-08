@@ -1,0 +1,391 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    position: fixed;
+    top: 0px;
+    border: 1px solid white;
+    background-color: white;
+    z-index: 1;
+}
+.apple image{
+    color: black;
+    position: absolute;
+    left: 290px;
+    top: 20px;
+}
+#apple{
+    position: absolute;
+    left: 300px;
+    top: 20px;
+}
+.store{
+    position: absolute;
+    left: 350px;
+    top: 20px;
+}
+.mac{
+       position: absolute;
+    left: 410px;
+    top: 20px;
+}
+.ipad{
+       position: absolute;
+    left: 460px;
+    top: 20px;
+}
+.iphone{
+       position: absolute;
+    left: 520px;
+    top: 20px;
+}
+.watch{
+       position: absolute;
+    left: 580px;
+    top: 20px;
+}
+.vision{
+       position: absolute;
+    left: 640px;
+    top: 20px;
+}
+.airpods{
+       position: absolute;
+    left: 700px;
+    top: 20px;
+}
+.tv{
+       position: absolute;
+    left: 760px;
+    top: 20px;
+}
+.entertainment{
+       position: absolute;
+    left: 850px;
+    top: 20px;
+}
+.accessories{
+       position: absolute;
+    left: 950px;
+    top: 20px;
+}
+.support{
+       position: absolute;
+    left: 1050px;
+    top: 20px;
+}
+.search{
+       position: absolute;
+    left: 1130px;
+    top: 20px;
+}
+.bag{
+       position: absolute;
+    left: 1190px;
+    top: 20px;
+}
+.background-image{
+      position: absolute;
+    left: 2px;
+    top: 70px;
+    width: 20px;
+    height: 100px;
+
+}
+.card-layout{
+    border: 5px solid rgb(37, 37, 243);
+    border-radius: 30%;
+    /* border-top-right-radius: 50%;
+       border-top-left-radius: 50%;
+       border-bottom-left-radius: 50%; */
+    width: 300px;
+    height: 180px;
+    background-color: rgb(37, 37, 243);
+    position: absolute;
+    top: 80px;
+     font-family:Arial, Helvetica, sans-serif;  
+    left: 500px;   
+}
+
+.card-layout>h1{
+    color: rgb(255, 255, 255);
+    position: absolute;
+ left: 30px;
+ top: 20px;
+}
+.card-layout>img{
+    position: absolute;
+    top: 0px;
+    left: 190px;
+}
+.card-layout>.phone{
+    position: absolute;
+    top: 80px;
+    left: 240px ;
+}
+.card-layout1{
+    border: 2px solid rgb(37, 37, 243);
+        border-radius: 30%;
+       width: 340px;
+    height: 70px;
+    background-color: rgb(37, 37, 243);
+    position: absolute;
+    top: 280px;
+    left: 500px; 
+      font-family:Arial, Helvetica, sans-serif;  
+}
+    .card-layout1>h1{
+color: white;
+position: absolute;
+top: 20px;
+    }
+    .card-layout2{
+            border: 5px solid rgb(37, 37, 243);
+    border-radius: 30%;
+        width: 300px;
+    height: 195px;
+    background-color: rgb(37, 37, 243);
+    position: absolute;
+    top: 370px;
+    left: 500px;
+ 
+    }
+        .card-layout2>h1{
+color: white;
+position: absolute;
+top: 20px;
+left: 35px;
+   font-family:Arial, Helvetica, sans-serif; 
+}
+.card-layout3{
+    position: absolute;
+    top: 700px;
+    width: 100px;
+
+}
+.card-layout3>h1{
+    position: absolute;
+    top: 30px;
+    left: 400px;
+  display: inline-block;
+}
+.card-layout3>p{
+    position: absolute;
+    top: 150px;
+    left: 1100px;   
+}
+.sky {
+  display: inline;
+   position: absolute;
+    top: 150px;
+    left: 400px; 
+    font-family: Arial, Helvetica, sans-serif;
+}
+.blue{
+      display: inline;
+   position: absolute;
+    top: 150px;
+    left: 430px;
+     font-family: Arial, Helvetica, sans-serif;
+}
+.color{
+      display: inline;
+   position: absolute;
+    top: 150px;
+     font-family: Arial, Helvetica, sans-serif;
+    left: 465px;
+}
+.button2{
+    background-color: rgb(215, 215, 218);
+    color: rgb(81, 63, 245);
+    position:absolute;
+    top: 580px;
+    left: 550px;
+    width: 90px;
+    height: 40px;
+    border: 1px solid rgb(28, 28, 243);
+    border-radius: 30%;
+    padding: 10px;
+}
+.button{
+    background-color: blue;
+    color: white;
+    position:absolute;
+    top: 200px;
+    left: 400px;
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 30%;
+    padding: 10px;
+}
+.button1{
+    background-color: rgb(215, 215, 218);
+    color: rgb(81, 63, 245);
+    position:absolute;
+    top: 200px;
+    left: 500px;
+    width: 90px;
+    height: 40px;
+    border: 1px solid rgb(28, 28, 243);
+    border-radius: 30%;
+    padding: 10px;
+}
+.card-layout4{
+     position: absolute;
+    top: 1000px;   
+}
+.card-layout4>h1,h5{
+       position: absolute;
+    top: 30px;
+    left: 450px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card-layout4>h5{
+         top: 65px;
+
+} 
+.button3{
+     background-color: blue;
+    color: white;
+    position:absolute;
+    top: 90px;
+    left: 450px;
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 30%;
+    padding: 10px;
+}
+.button4{
+        background-color: rgb(215, 215, 218);
+    color: rgb(81, 63, 245);
+    position:absolute;
+    top: 90px;
+    left: 550px;
+    width: 100px;
+    height: 40px;
+    border: 1px solid rgb(28, 28, 243);
+    border-radius: 30%;
+    padding: 10px;
+}
+.card-layout4>.ipadpro{
+ position: absolute;
+    left: 40px;
+    
+}
+.card-layout4>.ipadpro1{
+     position: absolute;
+    left:650px;
+    height: 400px;
+}
+.button5{
+     background-color: rgb(215, 215, 218);
+    color: rgb(81, 63, 245);
+    position:absolute;
+    top: 500px;
+    left: 200px;
+    width: 90px;
+    height: 40px;
+    border: 1px solid rgb(28, 28, 243);
+    border-radius: 30%;
+    padding: 10px;   
+}
+.button6
+{
+        background-color: blue;
+    color: white;
+    position:absolute;
+    top: 500px;
+    left: 100px;
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 30%;
+    padding: 10px;
+}
+.thin{
+    color:white ;
+    position: absolute;
+    top: 460px;
+    left:100px ;
+}
+.airpodpro{
+ position: absolute;
+ top: 850px;
+left: 40px;
+height: 400px;
+}
+.applewatch{
+     position: absolute;
+ top: 850px;
+left: 650px;
+height: 400px;
+}
+.phone2{
+    position: absolute;
+ top: 1270px;
+left: 40px;
+height: 400px;
+}
+.applecard{
+         position: absolute;
+ top: 1270px;
+left: 650px;
+height: 400px;
+}
+.button7{
+     background-color: blue;
+    color: white;
+    position:absolute;
+    top: 1370px;
+    left: 750px;
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 30%;
+    padding: 10px;
+}
+.button8{
+            background-color: rgb(215, 215, 218);
+    color: rgb(81, 63, 245);
+    position:absolute;
+    top: 1370px;
+    left: 880px;
+    width: 100px;
+    height: 40px;
+    border: 1px solid rgb(28, 28, 243);
+    border-radius: 30%;
+    padding: 10px;
+}
+.button9{
+         background-color: blue;
+    color: white;
+    position:absolute;
+    top: 1370px;
+    left: 170px;
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 30%;
+    padding: 10px;
+}
+.big{
+  position: absolute;
+ top: 1690px;
+left: 200px;
+height: 400px;   
+}
+.pic{
+      position: absolute;
+ top: 2100px;
+left: 20px;
+height: 400px; 
+}
+.pic1{
+          position: absolute;
+ top: 2100px;
+left: 600px;
+height: 400px; 
+}
